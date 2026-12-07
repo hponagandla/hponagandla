@@ -1,6 +1,6 @@
-# Hi, I'm Harshitha 👋
+# Hi, I'm Harshitha 👋 Thanks for stopping by!
 
-**HR professional working where people and data meet.** I recruit and run HR operations, and when a problem calls for it, I can use SQL and AI to turn workforce questions into decisions leaders can act on.
+I'm an HR professional who genuinely loves helping people find the right work and grow in it. I recruit and run HR operations, and when a problem calls for it, I use SQL and AI to turn your workforce questions into decisions you can act on.
 
 🎓 MS in Human Resource Management (Industrial and Organizational Psychology), STEM-designated, DePaul University, 2026
 🧬 B.Tech in Biotechnology, GITAM University
@@ -31,6 +31,6 @@
 
 ### A little about me
 
-I moved from biotechnology into HR because I wanted work that combines people with data. I taught myself SQL using only AI tools and built my first predictive model in three weeks. Outside of work, I'm Vice President of DePaul's HR Management Society and was named Best Volunteer 2025–2026 at Global DePaul.
+I came to the U.S. as a nervous newcomer, and HR is where I found my place. I believe every resume and every record has someone's livelihood behind it. I'm Vice President of DePaul's HR Management Society, was named Best Volunteer 2025–2026 at Global DePaul, and taught myself SQL with AI tools in three weeks. I'd love to connect!
 
 📍 Based in the United States · Open to relocation
