@@ -14,7 +14,7 @@ I'm an HR professional who genuinely loves helping people find the right work an
 - **Talent acquisition:** screening, interview coordination, onboarding and candidate experience
 - **People analytics:** retention and turnover analysis in SQL and Excel
 - **HR operations:** compliance tracking, HRIS data accuracy and process improvement
-- **AI in HR:** using AI tools to learn faster and design leaner workflows
+- **AI in HR:** using AI to learn faster and take routine work off people's plates
 
 ### Featured work
 
